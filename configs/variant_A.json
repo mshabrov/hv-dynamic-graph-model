@@ -1,0 +1,863 @@
+{
+ "name": "Тестовий фрагмент 750/330 кВ (варіант А)",
+ "vertices": [
+  {
+   "id": "g1",
+   "type": "G",
+   "U": [
+    750
+   ],
+   "kind": "АЕС",
+   "Pinst": 880,
+   "Pmin": 750,
+   "Pmax": 750,
+   "mode": "const",
+   "hours": [],
+   "x": 0,
+   "y": 7,
+   "note": "два блоки; 750 МВт за графіком"
+  },
+  {
+   "id": "g2",
+   "type": "G",
+   "U": [
+    330
+   ],
+   "kind": "ТЕС",
+   "Pinst": 600,
+   "Pmin": 100,
+   "Pmax": 600,
+   "mode": "balance",
+   "hours": [],
+   "x": 10.6,
+   "y": 8.1,
+   "note": "балансувальне джерело"
+  },
+  {
+   "id": "g3",
+   "type": "G",
+   "U": [
+    330
+   ],
+   "kind": "СЕС",
+   "Pinst": 200,
+   "Pmin": 0,
+   "Pmax": 200,
+   "mode": "ses",
+   "hours": [],
+   "x": 0,
+   "y": 0,
+   "note": ""
+  },
+  {
+   "id": "g4",
+   "type": "G",
+   "U": [
+    330
+   ],
+   "kind": "ГАЕС",
+   "Pinst": 250,
+   "Pmin": 0,
+   "Pmax": 250,
+   "mode": "schedule",
+   "hours": [
+    19,
+    20,
+    21
+   ],
+   "x": 10.6,
+   "y": 6.4,
+   "note": "генераторний режим"
+  },
+  {
+   "id": "g5",
+   "type": "G",
+   "U": [
+    330
+   ],
+   "kind": "Імпорт",
+   "Pinst": 400,
+   "Pmin": 0,
+   "Pmax": 400,
+   "mode": "import",
+   "hours": [],
+   "x": 0,
+   "y": 4.6,
+   "note": "міждержавний перетин, пара з c8"
+  },
+  {
+   "id": "s1",
+   "type": "S",
+   "U": [
+    750,
+    330
+   ],
+   "nAT": 2,
+   "SAT": 1000,
+   "x": 2,
+   "y": 7,
+   "note": ""
+  },
+  {
+   "id": "s2",
+   "type": "S",
+   "U": [
+    750,
+    330
+   ],
+   "nAT": 2,
+   "SAT": 1000,
+   "x": 2,
+   "y": 3.6,
+   "note": ""
+  },
+  {
+   "id": "s3",
+   "type": "S",
+   "U": [
+    330
+   ],
+   "nAT": 0,
+   "SAT": 0,
+   "x": 8,
+   "y": 7,
+   "note": ""
+  },
+  {
+   "id": "s4",
+   "type": "S",
+   "U": [
+    330
+   ],
+   "nAT": 0,
+   "SAT": 0,
+   "x": 5,
+   "y": 4.3,
+   "note": ""
+  },
+  {
+   "id": "s5",
+   "type": "S",
+   "U": [
+    330
+   ],
+   "nAT": 0,
+   "SAT": 0,
+   "x": 2,
+   "y": 0,
+   "note": ""
+  },
+  {
+   "id": "s6",
+   "type": "S",
+   "U": [
+    330
+   ],
+   "nAT": 0,
+   "SAT": 0,
+   "x": 8,
+   "y": 0.4,
+   "note": ""
+  },
+  {
+   "id": "s7",
+   "type": "S",
+   "U": [
+    330
+   ],
+   "nAT": 0,
+   "SAT": 0,
+   "x": 11,
+   "y": 0.4,
+   "note": "радіальна"
+  },
+  {
+   "id": "c1",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 290,
+   "cat": "I",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 3.7,
+   "y": 1.9,
+   "note": ""
+  },
+  {
+   "id": "c2",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 230,
+   "cat": "II",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 6.3,
+   "y": 8.9,
+   "note": ""
+  },
+  {
+   "id": "c3",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 230,
+   "cat": "I",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 5,
+   "y": 2.1,
+   "note": ""
+  },
+  {
+   "id": "c4",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 145,
+   "cat": "II",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 3.6,
+   "y": -1.6,
+   "note": ""
+  },
+  {
+   "id": "c5",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 145,
+   "cat": "II",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 8,
+   "y": -1.6,
+   "note": ""
+  },
+  {
+   "id": "c6",
+   "type": "L",
+   "U": [
+    330
+   ],
+   "Pn": 250,
+   "cat": "III",
+   "mode": "schedule",
+   "w": 0.5,
+   "hours": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "x": 10.6,
+   "y": 4.9,
+   "note": "насос ГАЕС, пара з g4"
+  },
+  {
+   "id": "c7",
+   "type": "L",
+   "U": [
+    110
+   ],
+   "Pn": 145,
+   "cat": "III",
+   "mode": "profile",
+   "w": null,
+   "hours": [],
+   "x": 11,
+   "y": -1.6,
+   "note": ""
+  },
+  {
+   "id": "c8",
+   "type": "L",
+   "U": [
+    330
+   ],
+   "Pn": 0,
+   "cat": "III",
+   "mode": "zero",
+   "w": 0.5,
+   "hours": [],
+   "x": 0,
+   "y": 2.6,
+   "note": "експорт, пара з g5"
+  }
+ ],
+ "links": [
+  {
+   "id": "l1",
+   "kind": "Л",
+   "a": "g1",
+   "b": "s1",
+   "U": 750,
+   "length_km": 25,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 4,
+   "note": "видача АЕС, коло 1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l2",
+   "kind": "Л",
+   "a": "g1",
+   "b": "s1",
+   "U": 750,
+   "length_km": 25,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 4,
+   "note": "видача АЕС, коло 2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l3",
+   "kind": "Л",
+   "a": "s1",
+   "b": "s2",
+   "U": 750,
+   "length_km": 250,
+   "S_T": null,
+   "Pst": 2000,
+   "nconductors": 4,
+   "note": "межа за стійкістю",
+   "pair_consumer": null
+  },
+  {
+   "id": "l4",
+   "kind": "Л",
+   "a": "g2",
+   "b": "s3",
+   "U": 330,
+   "length_km": 10,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "видача ТЕС, коло 1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l5",
+   "kind": "Л",
+   "a": "g2",
+   "b": "s3",
+   "U": 330,
+   "length_km": 10,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "видача ТЕС, коло 2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l6",
+   "kind": "Л",
+   "a": "g3",
+   "b": "s5",
+   "U": 330,
+   "length_km": 12,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "СЕС, одне коло",
+   "pair_consumer": null
+  },
+  {
+   "id": "l7",
+   "kind": "Л",
+   "a": "g4",
+   "b": "s3",
+   "U": 330,
+   "length_km": 15,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "ГАЕС",
+   "pair_consumer": "c6"
+  },
+  {
+   "id": "l8",
+   "kind": "Л",
+   "a": "s1",
+   "b": "s3",
+   "U": 330,
+   "length_km": 90,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l9",
+   "kind": "Л",
+   "a": "s1",
+   "b": "s4",
+   "U": 330,
+   "length_km": 110,
+   "S_T": null,
+   "Pst": 380,
+   "nconductors": 1,
+   "note": "межа за стійкістю",
+   "pair_consumer": null
+  },
+  {
+   "id": "l10",
+   "kind": "Л",
+   "a": "s2",
+   "b": "s4",
+   "U": 330,
+   "length_km": 70,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l11",
+   "kind": "Л",
+   "a": "s2",
+   "b": "s5",
+   "U": 330,
+   "length_km": 130,
+   "S_T": null,
+   "Pst": 380,
+   "nconductors": 1,
+   "note": "межа за стійкістю",
+   "pair_consumer": null
+  },
+  {
+   "id": "l12",
+   "kind": "Л",
+   "a": "s3",
+   "b": "s4",
+   "U": 330,
+   "length_km": 60,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l13",
+   "kind": "Л",
+   "a": "s3",
+   "b": "s6",
+   "U": 330,
+   "length_km": 85,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l14",
+   "kind": "Л",
+   "a": "s4",
+   "b": "s6",
+   "U": 330,
+   "length_km": 75,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l15",
+   "kind": "Л",
+   "a": "s5",
+   "b": "s6",
+   "U": 330,
+   "length_km": 95,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "",
+   "pair_consumer": null
+  },
+  {
+   "id": "l16",
+   "kind": "Л",
+   "a": "s6",
+   "b": "s7",
+   "U": 330,
+   "length_km": 50,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "тупикова",
+   "pair_consumer": null
+  },
+  {
+   "id": "l17",
+   "kind": "Т",
+   "a": "s2",
+   "b": "c1",
+   "U": 330,
+   "length_km": null,
+   "S_T": 250,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l18",
+   "kind": "Т",
+   "a": "s2",
+   "b": "c1",
+   "U": 330,
+   "length_km": null,
+   "S_T": 250,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l19",
+   "kind": "Т",
+   "a": "s3",
+   "b": "c2",
+   "U": 330,
+   "length_km": null,
+   "S_T": 200,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l20",
+   "kind": "Т",
+   "a": "s3",
+   "b": "c2",
+   "U": 330,
+   "length_km": null,
+   "S_T": 200,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l21",
+   "kind": "Т",
+   "a": "s4",
+   "b": "c3",
+   "U": 330,
+   "length_km": null,
+   "S_T": 200,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l22",
+   "kind": "Т",
+   "a": "s4",
+   "b": "c3",
+   "U": 330,
+   "length_km": null,
+   "S_T": 200,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l23",
+   "kind": "Т",
+   "a": "s5",
+   "b": "c4",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l24",
+   "kind": "Т",
+   "a": "s5",
+   "b": "c4",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l25",
+   "kind": "Т",
+   "a": "s6",
+   "b": "c5",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l26",
+   "kind": "Т",
+   "a": "s6",
+   "b": "c5",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l27",
+   "kind": "Т",
+   "a": "s7",
+   "b": "c7",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т1",
+   "pair_consumer": null
+  },
+  {
+   "id": "l28",
+   "kind": "Т",
+   "a": "s7",
+   "b": "c7",
+   "U": 330,
+   "length_km": null,
+   "S_T": 125,
+   "Pst": null,
+   "nconductors": null,
+   "note": "Т2",
+   "pair_consumer": null
+  },
+  {
+   "id": "l29",
+   "kind": "Л",
+   "a": "g5",
+   "b": "s2",
+   "U": 330,
+   "length_km": 40,
+   "S_T": null,
+   "Pst": null,
+   "nconductors": 1,
+   "note": "міждержавний перетин",
+   "pair_consumer": "c8"
+  }
+ ],
+ "profiles": {
+  "load": [
+   0.72,
+   0.7,
+   0.68,
+   0.68,
+   0.7,
+   0.74,
+   0.8,
+   0.88,
+   0.92,
+   0.94,
+   0.95,
+   0.95,
+   0.94,
+   0.93,
+   0.92,
+   0.92,
+   0.94,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.88,
+   0.8
+  ],
+  "ses": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.02,
+   0.12,
+   0.3,
+   0.5,
+   0.7,
+   0.86,
+   0.96,
+   1.0,
+   0.97,
+   0.88,
+   0.74,
+   0.55,
+   0.34,
+   0.14,
+   0.03,
+   0,
+   0,
+   0,
+   0
+  ],
+  "temp": [
+   19,
+   18,
+   18,
+   17,
+   17,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   33,
+   33,
+   32,
+   31,
+   29,
+   27,
+   25,
+   23,
+   22,
+   21,
+   20
+  ]
+ },
+ "params": {
+  "Idop": 825,
+  "cosphi": 0.9,
+  "uk": 0.11,
+  "k_av": 1.3,
+  "nu0_line": 0.6,
+  "nu_T": 0.02,
+  "nu_V": 0.02,
+  "r_line": 10.0,
+  "r_T": 768.0,
+  "r_V": 12.0,
+  "x0": {
+   "750": 0.29,
+   "330": 0.33
+  },
+  "Sbase": 100.0,
+  "wcat": {
+   "I": 3.0,
+   "II": 2.0,
+   "III": 1.0
+  },
+  "eps_rel": 0.01,
+  "k_theta_points": [
+   [
+    0,
+    1.24
+   ],
+   [
+    25,
+    1.0
+   ],
+   [
+    35,
+    0.88
+   ]
+  ],
+  "dt_h": 1.0
+ },
+ "event": {
+  "link": "l3",
+  "start": 14,
+  "end": 24
+ },
+ "n1_hours": [
+  20,
+  13
+ ],
+ "mc": {
+  "years": 300,
+  "seed": 20261018
+ },
+ "seed_map": {
+  "l1": 788583957,
+  "l2": 1419023084,
+  "l3": 202386881,
+  "l4": 239642179,
+  "l5": 2138715493,
+  "l6": 416818444,
+  "l7": 1813383598,
+  "l8": 1601637556,
+  "l9": 398600102,
+  "l10": 873443340,
+  "l11": 1047500684,
+  "l12": 1212040302,
+  "l13": 1128702310,
+  "l14": 963332056,
+  "l15": 518945024,
+  "l16": 839984454,
+  "l17": 1978982744,
+  "l18": 1306569878,
+  "l19": 1661084713,
+  "l20": 531147676,
+  "l21": 837756717,
+  "l22": 1172028265,
+  "l23": 776240056,
+  "l24": 1083591645,
+  "l25": 655990260,
+  "l26": 136144262,
+  "l27": 1624976802,
+  "l28": 126439931,
+  "l29": 906437309,
+  "l30": 1054531445,
+  "g1": 79422919,
+  "g2": 1581366877,
+  "g3": 969333762,
+  "g4": 1414907202,
+  "g5": 1492491646,
+  "g6": 1728218907,
+  "s1": 609087660,
+  "s2": 1746846807,
+  "s3": 712222874,
+  "s4": 1117791481,
+  "s5": 1778795140,
+  "s6": 442327933,
+  "s7": 1609916581,
+  "c1": 439656637,
+  "c2": 473393217,
+  "c3": 1060554545,
+  "c4": 633449847,
+  "c5": 553639378,
+  "c6": 1198445810,
+  "c7": 445834321,
+  "c8": 247272080
+ }
+}

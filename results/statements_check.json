@@ -1,0 +1,30 @@
+{
+ "statement_1": {
+  "hours": [
+   2,
+   13,
+   18,
+   20
+  ],
+  "states": 200,
+  "violations": 0,
+  "states_dc_strictly_larger": 0,
+  "max_difference": 0.0
+ },
+ "statement_2": [
+  {
+   "variant": "A",
+   "states": 1226,
+   "pairs": 9808,
+   "pairs_with_shortfall": 969,
+   "mismatches": 0
+  },
+  {
+   "variant": "B",
+   "states": 1327,
+   "pairs": 10616,
+   "pairs_with_shortfall": 916,
+   "mismatches": 0
+  }
+ ]
+}

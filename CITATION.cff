@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Dynamic graph model of a high-voltage power supply system: code and results"
+type: software
+authors:
+  - family-names: Suvorov
+    given-names: Vladyslav
+  - family-names: Shabrov
+    given-names: Maksym
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+# doi: додати після отримання DOI

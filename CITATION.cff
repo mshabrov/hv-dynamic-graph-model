@@ -10,3 +10,12 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-27"
 license: MIT
+repository-code: "https://github.com/mshabrov/hv-dynamic-graph-model"
+doi: 10.5281/zenodo.25695517
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25695517
+    description: "DOI for all versions; resolves to the latest one"
+  - type: doi
+    value: 10.5281/zenodo.25695518
+    description: "DOI of version 1.0.0"
